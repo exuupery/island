@@ -312,10 +312,12 @@ The forecast is from [MET Norway](https://www.met.no/en) (CC BY 4.0), the city s
 
 <div align="center">
 
+**Динамический остров (Dynamic Island) для Windows 10 и 11**
+
 Жидкая чёрная пилюля вверху экрана: показывает, что происходит прямо сейчас,<br>
 и раскрывается в набор инструментов, когда к ней тянешься.
 
-<img src="docs/img/ru/hero.png" width="860" alt="Island раскрыт на вкладке «Главная»: плеер, громкость, быстрые действия, лаунчер">
+<img src="docs/img/ru/hero.png" width="860" alt="Динамический остров Island раскрыт на вкладке «Главная»: плеер, громкость, быстрые действия, лаунчер">
 
 </div>
 
